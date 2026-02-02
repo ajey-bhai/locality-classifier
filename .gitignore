@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# env / secrets
+.env
+**/.env
+.env.*
+
+# build output
+dist/
+build/
+coverage/
+.vite/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# optional: keep CSV local (uncomment if you don't want to commit it)
+# Locality Master N8N - Sheet1.csv
+
